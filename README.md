@@ -1,63 +1,100 @@
 # ESP32 Embedded Systems
 
-A collection of five beginner-level embedded systems projects developed using the **ESP32 microcontroller** and the **Wokwi** simulation platform.
+A collection of eight beginner-level electronics and embedded systems projects developed using the **ESP32 microcontroller**, **Wokwi**, and **Falstad Circuit Simulator**.
 
 ## About This Repository
-This repository documents my initial hands-on learning of embedded systems programming with ESP32.
 
-The projects focus on fundamental microcontroller concepts, including GPIO operations, digital input and output, Analog-to-Digital Conversion (ADC), Pulse Width Modulation (PWM), and buzzer control.
+This repository documents my hands-on learning and practical exploration of electronics and embedded systems programming.
 
-All five projects were developed and tested in the Wokwi online simulator.
+The projects focus on fundamental microcontroller and electronics concepts, including GPIO operations, digital input and output, Analog-to-Digital Conversion (ADC), Pulse Width Modulation (PWM), voltage division, analog temperature sensing, and relay-based switching.
+
+The projects were developed and tested using the Wokwi and Falstad online simulation platforms.
 
 ## Tools and Technologies
+
 - ESP32 DevKit V1
 - Embedded C/C++
 - Wokwi Online Simulator
+- Falstad Circuit Simulator
 - GitHub
 
 ## Projects
 
 ### 01. Traffic Light Controller
+
 - **Concepts:** GPIO, digital output, timing control.
 - **Description:** Simulates a traffic light system using three LEDs representing red, yellow, and green signals. The LEDs turn on and off in a programmed sequence using digital output commands and delays.
 - **Wokwi Simulation:** [Open Project](https://wokwi.com/projects/483763803498401793)
 - **Source Code:** `01_Traffic_Light/traffic_light.ino`
 
 ### 02. Push-Button Controlled LED
+
 - **Concepts:** Digital input, digital output, `INPUT_PULLUP`.
 - **Description:** Controls an LED using a push button. The ESP32 reads the button state and switches the LED on or off accordingly.
 - **Wokwi Simulation:** [Open Project](https://wokwi.com/projects/483768940980804609)
 - **Source Code:** `02_Button_LED/button_led.ino`
 
 ### 03. Potentiometer ADC Reader
+
 - **Concepts:** Analog input, Analog-to-Digital Conversion (ADC), Serial Monitor.
 - **Description:** Reads the analog voltage from a potentiometer through an ESP32 ADC pin and displays the converted digital readings through the Serial Monitor.
 - **Wokwi Simulation:** [Open Project](https://wokwi.com/projects/483769720869823489)
 - **Source Code:** `03_Potentiometer_ADC/potentiometer_adc.ino`
 
 ### 04. PWM LED Brightness Control
+
 - **Concepts:** Pulse Width Modulation (PWM), LEDC peripheral.
 - **Description:** Controls LED brightness by gradually increasing and decreasing the PWM duty cycle using the ESP32 LEDC functionality.
 - **Wokwi Simulation:** [Open Project](https://wokwi.com/projects/483771159561357313)
 - **Source Code:** `04_PWM_Brightness/pwm_brightness.ino`
 
 ### 05. Buzzer Alarm
+
 - **Concepts:** GPIO output, tone generation, timing control.
 - **Description:** Generates an intermittent sound using a buzzer connected to an ESP32 GPIO pin.
 - **Wokwi Simulation:** [Open Project](https://wokwi.com/projects/483771543161985025)
 - **Source Code:** `05_Buzzer_Alarm/buzzer_alarm.ino`
 
+### 06. Voltage Divider Circuit
+
+- **Concepts:** Voltage division, series resistance, Ohm's Law, voltage measurement.
+- **Description:** Designed and simulated a voltage divider circuit using two resistors and a 5 V DC supply to obtain a desired output voltage. Performed resistor calculations for a target output voltage of 2 V and verified the result through simulation.
+- **Simulation Platform:** Falstad Circuit Simulator.
+- **Simulation Screenshot:** `06_Voltage_Divider/voltage_divider.png`
+
+### 07. NTC Temperature Sensor Interfacing
+
+- **Concepts:** Analog sensors, ADC, thermistor characteristics, voltage divider, temperature calculation.
+- **Description:** Interfaced an NTC temperature sensor module with the ESP32 to measure temperature through analog voltage readings. Converted ADC readings into resistance values and calculated temperature using the Beta parameter equation. Verified the temperature readings through the Wokwi simulation.
+- **Wokwi Simulation:** [Open Project](https://wokwi.com/projects/483852826619126785)
+- **Source Code:** `07_NTC_Temperature_Sensor/ntc_temperature.ino`
+
+### 08. ESP32-Based Relay Switching Circuit
+
+- **Concepts:** GPIO digital output, relay operation, electrical switching, load control.
+- **Description:** Interfaced a relay module with the ESP32 to control an LED load through programmed digital output signals. Used GPIO control to activate and deactivate the relay, demonstrating the principle of electrically controlled switching.
+- **Wokwi Simulation:** [Open Project](https://wokwi.com/projects/483853989931742209)
+- **Source Code:** `08_Relay_Switching/relay_switching.ino`
+
 ## Learning Outcomes
+
 Through these projects, I practised:
+
 - Configuring ESP32 GPIO pins as input and output.
 - Controlling external output devices.
 - Reading digital signals from push buttons.
 - Understanding analog sensor readings using ADC.
 - Controlling LED brightness using PWM.
 - Generating buzzer output signals.
+- Understanding voltage division and performing resistor calculations.
+- Interfacing an NTC temperature sensor with the ESP32.
+- Converting ADC readings into resistance and temperature values.
+- Understanding relay operation and controlling an external LED load.
 - Writing and testing microcontroller programs using ESP32 and Wokwi.
+- Designing and simulating basic electronic circuits using Falstad.
 
 ## Repository Structure
+
 ```text
 ESP32-Embedded-Systems-Day-01/
 │
@@ -76,13 +113,24 @@ ESP32-Embedded-Systems-Day-01/
 ├── 05_Buzzer_Alarm/
 │   └── buzzer_alarm.ino
 │
+├── 06_Voltage_Divider/
+│   └── voltage_divider.png
+│
+├── 07_NTC_Temperature_Sensor/
+│   └── ntc_temperature.ino
+│
+├── 08_Relay_Switching/
+│   └── relay_switching.ino
+│
 └── README.md
 ```
 
 ## Development and Testing
-The programs were developed for the ESP32 and tested through the Wokwi online simulator.
+
+The ESP32 programs were developed using Embedded C/C++ and tested through the Wokwi online simulator. The voltage divider circuit was designed and verified using the Falstad Circuit Simulator.
 
 > **Note:** These projects were simulation-tested. Physical hardware testing has not yet been performed.
 
 ## Author
+
 Electrical Engineering Student | Embedded Systems Learner
