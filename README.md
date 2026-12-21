@@ -1,21 +1,23 @@
 # ESP32 Embedded Systems
 
-A collection of eight beginner-level electronics and embedded systems projects developed using the **ESP32 microcontroller**, **Wokwi**, and **Falstad Circuit Simulator**.
+A collection of nine beginner-level electronics and embedded systems projects developed using the **ESP32 microcontroller**, **Wokwi**, **Falstad Circuit Simulator**, and **Tinkercad Circuits**.
 
 ## About This Repository
 
 This repository documents my hands-on learning and practical exploration of electronics and embedded systems programming.
 
-The projects focus on fundamental microcontroller and electronics concepts, including GPIO operations, digital input and output, Analog-to-Digital Conversion (ADC), Pulse Width Modulation (PWM), voltage division, analog temperature sensing, and relay-based switching.
+The projects focus on fundamental microcontroller and electronics concepts, including GPIO operations, digital input and output, Analog-to-Digital Conversion (ADC), Pulse Width Modulation (PWM), voltage division, analog temperature sensing, relay-based switching, and sensor acquisition.
 
-The projects were developed and tested using the Wokwi and Falstad online simulation platforms.
+The projects were developed and tested using the Wokwi, Falstad, and Tinkercad online simulation platforms.
 
 ## Tools and Technologies
 
 - ESP32 DevKit V1
+- Arduino Uno R3 (Tinkercad simulation)
 - Embedded C/C++
 - Wokwi Online Simulator
 - Falstad Circuit Simulator
+- Tinkercad Circuits
 - GitHub
 
 ## Projects
@@ -76,6 +78,17 @@ The projects were developed and tested using the Wokwi and Falstad online simula
 - **Wokwi Simulation:** [Open Project](https://wokwi.com/projects/483853989931742209)
 - **Source Code:** `08_Relay_Switching/relay_switching.ino`
 
+### 09. Environmental Monitoring — Temperature and Light Acquisition
+
+- **Concepts:** Sensor acquisition, analog input, ADC, I2C communication, UART/Serial monitoring, sensor data organisation.
+- **Description:** Developed an environmental monitoring simulation using an Arduino Uno, TMP36 temperature sensor, and LDR photoresistor. Acquired temperature and ambient light readings through analog inputs and displayed the sensor values on a 16×2 I2C LCD. Explored sensor data organisation and modular firmware development.
+- **Simulation Platform:** Tinkercad Circuits.
+- **Tinkercad Simulation:** [Open Project](https://www.tinkercad.com/things/1kWw99CHfjY-environmental-monitor-temp-amp-light-lcd)
+- **Source Code:** `09-Sensor-Acquisition-Tinkercad/sensor_acquisition.ino`
+- **Circuit Screenshot:** `09-Sensor-Acquisition-Tinkercad/sensor acquisition.png`
+
+**Note:** This project uses an Arduino Uno R3 because the required ESP32 and sensor combination was not available in the selected simulation environment. The I2C LCD demonstrates I2C communication; it is not an I2C sensor.
+
 ## Learning Outcomes
 
 Through these projects, I practised:
@@ -90,8 +103,11 @@ Through these projects, I practised:
 - Interfacing an NTC temperature sensor with the ESP32.
 - Converting ADC readings into resistance and temperature values.
 - Understanding relay operation and controlling an external LED load.
+- Acquiring temperature and light readings using analog sensors.
+- Exploring I2C communication through an LCD.
+- Organising sensor readings and understanding modular firmware.
 - Writing and testing microcontroller programs using ESP32 and Wokwi.
-- Designing and simulating basic electronic circuits using Falstad.
+- Designing and simulating electronic circuits using Falstad and Tinkercad.
 
 ## Repository Structure
 
@@ -122,12 +138,16 @@ ESP32-Embedded-Systems-Day-01/
 ├── 08_Relay_Switching/
 │   └── relay_switching.ino
 │
+├── 09-Sensor-Acquisition-Tinkercad/
+│   ├── sensor_acquisition.ino
+│   └── sensor acquisition.png
+│
 └── README.md
 ```
 
 ## Development and Testing
 
-The ESP32 programs were developed using Embedded C/C++ and tested through the Wokwi online simulator. The voltage divider circuit was designed and verified using the Falstad Circuit Simulator.
+The ESP32 programs were developed using Embedded C/C++ and tested through the Wokwi online simulator. The voltage divider circuit was designed and verified using the Falstad Circuit Simulator. The environmental monitoring project was developed and simulated using the Arduino Uno in Tinkercad Circuits.
 
 > **Note:** These projects were simulation-tested. Physical hardware testing has not yet been performed.
 
